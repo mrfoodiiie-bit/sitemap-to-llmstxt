@@ -1,0 +1,13 @@
+{
+  "name": "sitemap-to-llmstxt",
+  "version": "0.1.0",
+  "description": "Generate an llms.txt file for any website from its sitemap. Zero dependencies.",
+  "type": "module",
+  "bin": { "sitemap-to-llmstxt": "src/cli.js" },
+  "exports": "./src/core.js",
+  "files": ["src"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["llms.txt", "llmstxt", "sitemap", "seo", "geo", "ai-search", "cli"],
+  "license": "MIT"
+}
